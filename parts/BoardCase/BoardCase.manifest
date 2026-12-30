@@ -1,0 +1,13 @@
+{
+  "autodeskProduct": "Fusion",
+  "type": "script",
+  "id": "62c23e1d-77d5-4425-9576-ba55a66d8b3e",
+  "author": "Jacob Ferreira",
+  "description": {
+    "": "Two-part case for a small board with a screen."
+  },
+  "version": "1.0.0",
+  "runOnStartup": false,
+  "supportedOS": "windows|mac",
+  "editEnabled": true
+}

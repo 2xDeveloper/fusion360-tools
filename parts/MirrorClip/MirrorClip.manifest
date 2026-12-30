@@ -1,0 +1,13 @@
+{
+  "autodeskProduct": "Fusion",
+  "type": "script",
+  "id": "efe8adcc-90df-49af-89fa-4a735c6340e9",
+  "author": "Jacob Ferreira",
+  "description": {
+    "": "Clip that holds a sheet of mirror against a thin monitor."
+  },
+  "version": "1.0.0",
+  "runOnStartup": false,
+  "supportedOS": "windows|mac",
+  "editEnabled": true
+}

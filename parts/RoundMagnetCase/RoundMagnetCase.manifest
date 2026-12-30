@@ -1,0 +1,13 @@
+{
+  "autodeskProduct": "Fusion",
+  "type": "script",
+  "id": "bafa09fa-291d-4049-aac4-477b904e5c68",
+  "author": "Jacob Ferreira",
+  "description": {
+    "": "Round case for a round display board with a magnet ring on the back."
+  },
+  "version": "1.0.0",
+  "runOnStartup": false,
+  "supportedOS": "windows|mac",
+  "editEnabled": true
+}

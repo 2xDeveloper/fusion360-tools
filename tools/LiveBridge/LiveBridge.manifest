@@ -1,0 +1,13 @@
+{
+  "autodeskProduct": "Fusion",
+  "type": "addin",
+  "id": "a35b5273-5dff-45a9-bfcb-f4ab45891b56",
+  "author": "Jacob Ferreira",
+  "description": {
+    "": "Lets other programs on this computer draw in the open design."
+  },
+  "version": "1.0.0",
+  "runOnStartup": false,
+  "supportedOS": "windows|mac",
+  "editEnabled": true
+}

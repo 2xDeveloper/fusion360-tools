@@ -1,0 +1,13 @@
+{
+  "autodeskProduct": "Fusion",
+  "type": "script",
+  "id": "ff5b0135-2ed2-4e5a-ad95-489549dab7e4",
+  "author": "Jacob Ferreira",
+  "description": {
+    "": "Saves every visible body as its own STL file."
+  },
+  "version": "1.0.0",
+  "runOnStartup": false,
+  "supportedOS": "windows|mac",
+  "editEnabled": true
+}
