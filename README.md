@@ -1,5 +1,7 @@
 # Fusion 360 tools
 
+[![tests](https://github.com/2xDeveloper/fusion360-tools/actions/workflows/tests.yml/badge.svg)](https://github.com/2xDeveloper/fusion360-tools/actions/workflows/tests.yml)
+
 Python scripts for Autodesk Fusion that draw 3D-printed cases from a list of measurements, plus two tools for working faster. Change a number, run the script again, and the part fits a different board.
 
 ![A two-part case for a small board, a round case with a deep pocket, and a small clip](docs/parts.png)
